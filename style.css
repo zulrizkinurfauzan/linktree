@@ -1,0 +1,79 @@
+* {
+font-family: 'Segoe UI', sans-serif;
+}
+
+
+body {
+min-height: 100vh;
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+display: flex;
+justify-content: center;
+align-items: center;
+color: #fff;
+}
+
+
+.card {
+width: 100%;
+max-width: 380px;
+padding: 30px;
+text-align: center;
+border-radius: 20px;
+background: rgba(255,255,255,0.08);
+backdrop-filter: blur(15px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+
+.avatar {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+object-fit: cover;
+border: 3px solid #fff;
+margin-bottom: 15px;
+}
+
+
+h1 {
+font-size: 26px;
+margin-bottom: 5px;
+}
+
+
+.bio {
+font-size: 14px;
+opacity: 0.8;
+margin-bottom: 25px;
+}
+
+
+.btn {
+display: block;
+padding: 15px;
+margin: 12px 0;
+border-radius: 14px;
+text-decoration: none;
+color: #fff;
+font-weight: 600;
+letter-spacing: 0.5px;
+transition: transform 0.25s, box-shadow 0.25s;
+}
+
+
+.btn:hover {
+transform: translateY(-3px) scale(1.02);
+box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+
+.ig { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
+.wa { background: linear-gradient(45deg, #25d366, #128c7e); }
+.tt { background: linear-gradient(45deg, #000000, #333333); }
+
+
+footer {
+margin-top: 25px;
+font-size: 12px;
+opacity: 0.6;
+}
